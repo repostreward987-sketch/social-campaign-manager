@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; }
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+  font: 1.05rem/1.65 system-ui, sans-serif;
+}
+h1 { font-size: 2rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2.25rem; }
+.intro { font-size: 1.2rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #8886; }
